@@ -25,6 +25,7 @@ A list of awesome MCP Gateway Products. [Open a pull request](https://github.com
 - [Obot](https://github.com/obot-platform/obot) - Open-source MCP Gateway and AI Platform.
 - [Pomerium](https://github.com/pomerium/pomerium) - Open-source MCP gateway that secures access to your MCP servers with authentication and access policies, including per-tool controls.
 - [Unla](https://github.com/AmoyLab/Unla) - MCP Gateway - A lightweight gateway service that instantly transforms existing MCP Servers and APIs into MCP servers with zero code changes.
+- [SpecStream](https://specstream.ai/mcp) - Live web search, page extraction, structured datasets, and hosted MCP server with source URLs on every result.
 
 ## Commercial MCP Gateways
 
