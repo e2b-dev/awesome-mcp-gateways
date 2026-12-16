@@ -31,6 +31,7 @@ A list of awesome MCP Gateway Products. [Open a pull request](https://github.com
 - [Alpic](https://alpic.ai) - Alpic's all-in-one cloud platform provides the infrastructure and tools to turn your product into an AI-native experience.
 - [Arcade](https://www.arcade.dev) - Securely connect your AI to MCPs, APIs, data, and more.
 - [Composio MCP Gateway](https://composio.dev/mcp-gateway) - The MCP gateway built for enterprise AI adoption. 1,500+ managed integrations, production-grade execution, and the governance to roll AI out to every team safely.
+- [Duks](https://duks.ai/en) - Hosted MCP gateway for companies: connects Claude, ChatGPT and Copilot to business systems such as Business Central, e-conomic, Microsoft 365 and HubSpot, with per-person roles, an audit log and EU hosting.
 - [E2B](https://e2b.dev/docs/mcp?utm_source=github&utm_medium=referral&utm_campaign=readme&utm_content=awesome-mcp-gateways) - Connect to 200+ tools through the Model Context Protocol.
 - [Golf](https://golf.dev) - Deploy production-ready, official MCP servers for your company.
 - [KYDE Gateway](https://kyde.com) - OpenAI-compatible LLM and MCP gateway with Ed25519-signed audit ledger, DLP enforcement, and per-tool MCP policies.
