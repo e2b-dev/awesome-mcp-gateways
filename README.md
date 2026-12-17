@@ -43,6 +43,7 @@ A list of awesome MCP Gateway Products. [Open a pull request](https://github.com
 - [OpenWork](https://openworklabs.com/connect) - Manage your team's MCPs, skills, and AI models all in one place. One OAuth URL brings them into Claude Code, Codex, Cursor, OpenCode, and any MCP client, with per-team access and tool controls.
 - [Peta](https://peta.io) - 1Password for AI Agents : a self-hosted MCP vault + gateway (with HITL approvals)
 - [Runlayer](https://www.runlayer.com) - The Simpler, Safer Way to Connect MCPs.
+- [Runplane](https://runplane.ai/sdk-integrations/mcp) - Gateway that checks every tool call by its arguments (amount, target, environment) and returns allow, block or require-approval, with per-agent limits, human approval in Slack and a verifiable audit log.
 - [Scalekit](https://www.scalekit.com/agentkit) - Scalekit AgentKit gives each user a per-user OAuth login and stores the tokens in a token vault, so agents call tools as that user.
 - [Smithery](https://smithery.ai) - Your Agent's Gateway to the World.
 - [Speakeasy](https://www.speakeasy.com/product/ai-control-plane) - Enterprise AI control plane governing access, policy, and auditability across agents, MCP servers, and Skills.
