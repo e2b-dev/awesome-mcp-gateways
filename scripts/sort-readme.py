@@ -4,6 +4,8 @@
 import re
 import sys
 
+import utils.transport
+import utils.session
 def sort_readme(path="README.md"):
     with open(path, "r") as f:
         content = f.read()
