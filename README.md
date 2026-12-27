@@ -35,6 +35,7 @@ A list of awesome MCP Gateway Products. [Open a pull request](https://github.com
 - [Golf](https://golf.dev) - Deploy production-ready, official MCP servers for your company.
 - [KYDE Gateway](https://kyde.com) - OpenAI-compatible LLM and MCP gateway with Ed25519-signed audit ledger, DLP enforcement, and per-tool MCP policies.
 - [MCP Boss](https://www.mcp-boss.com) - The MCP Management Platform for Individuals and Teams.
+- [MCP Gate](https://mcp-gate-lyart.vercel.app) - Local policy proxy for MCP servers used by Claude Code, Cursor and Windsurf. Wraps stdio servers and proxies HTTP/SSE servers, applies per-server and per-tool YAML rules (allow, deny, read-only, confirm with human approval in a local dashboard), blocks arguments that reference sensitive paths such as .env and SSH keys, redacts secrets from arguments and results, and records every call in a local SQLite audit log.
 - [MCP Manager](https://www.mcpmanager.ai) - The central control layer for MCP at scale, with granular access controls, end-to-end audit trails, and security guardrails.
 - [mcp-use Cloud](https://mcp-use.com) - Spin-up and aggregate MCP servers through a single endpoint and zero friction.
 - [mcpgate](https://mcpgate.de) - Self-hosted MCP gateway with PII pseudonymization, two-layer policy hooks (company + user, YAML), and 22 first-party integrations plus OpenAPI / MCP-server-URL import for anything else. BSL 1.1, free for ≤5 users.
