@@ -42,6 +42,7 @@ A list of awesome MCP Gateway Products. [Open a pull request](https://github.com
 - [MintMCP](https://mintmcp.com) - Enterprise MCP gateway with one-click deploys, OAuth/SSO, monitoring, and real-time security guardrails.
 - [OpenWork](https://openworklabs.com/connect) - Manage your team's MCPs, skills, and AI models all in one place. One OAuth URL brings them into Claude Code, Codex, Cursor, OpenCode, and any MCP client, with per-team access and tool controls.
 - [Peta](https://peta.io) - 1Password for AI Agents : a self-hosted MCP vault + gateway (with HITL approvals)
+- [Runelay](https://runelay.com) - Self-hosted shared workspace that gives Claude Code, Codex, Cursor and other agents one MCP endpoint for every connected account, skill and memory, with scoped access per agent and an activity log. Also available as Runelay Cloud.
 - [Runlayer](https://www.runlayer.com) - The Simpler, Safer Way to Connect MCPs.
 - [Scalekit](https://www.scalekit.com/agentkit) - Scalekit AgentKit gives each user a per-user OAuth login and stores the tokens in a token vault, so agents call tools as that user.
 - [Smithery](https://smithery.ai) - Your Agent's Gateway to the World.
